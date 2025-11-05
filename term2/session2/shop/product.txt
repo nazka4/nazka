@@ -1,0 +1,4 @@
+product,price,number
+iphone 14,80000000,0
+samsung a14,80000000,5
+xiaomi poco x5,90000000,8

@@ -1,0 +1,5 @@
+food,price,number
+burger,200000,10
+pizza,400000,45
+sandwich,80000,80
+french fries,50000,140
